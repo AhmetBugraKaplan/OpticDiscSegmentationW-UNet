@@ -136,14 +136,3 @@ python mainv3.py
 <img width="4164" height="1464" alt="training_curves" src="https://github.com/user-attachments/assets/02921440-c46e-4cfb-902b-2804b8e75612" />
 
 <img width="4699" height="4765" alt="segmentation_examples" src="https://github.com/user-attachments/assets/6e0bacbf-031f-4048-93e4-0165ecdd8d40" />
-
----
-
-## 📄 Akademik Referans
-
-Bu proje aşağıdaki akademik çalışmaya dayanmaktadır:
-
-**Derin Denetim ve Test Zamanı Artırımı ile Güçlendirilmiş Hafif U-Net Kullanarak Optik Disk Segmentasyonu**
-
-
-REFUGE2 veri seti üzerinde geliştirilmiştir.
