@@ -30,29 +30,6 @@ Amaç, **düşük hesaplama maliyeti** ile **yüksek segmentasyon performansı**
 
 **Toplam Parametre Sayısı**: ~483.000
 
----
-
-## 🗂️ Veri Seti Yapısı
-
-Proje aşağıdaki klasör yapısını bekler:
-
-```
-veriseti/
-└── refuge2/
-    ├── train/
-    │   ├── images/
-    │   └── mask/
-    ├── val/
-    │   ├── images/
-    │   └── mask/
-    └── test/
-        ├── images/
-        └── mask/
-```
-
-> Maskelerde **0 ve 128 → Optik Disk**, **255 → Arka Plan** olarak işlenir.
-
----
 
 ## 🔄 Veri Artırma (Augmentation)
 
